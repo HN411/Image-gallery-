@@ -1,0 +1,198 @@
+/* 🌌 Dark Futuristic Theme */
+:root {
+    --bg-dark: #121212;
+    --bg-card: #1e1e1e;
+    --text-light: #f5f5f5;
+    --text-dim: #b3b3b3;
+    --gradient: linear-gradient(90deg, #00f5d4, #00bbf9, #9b5de5);
+    --accent: #00f5d4;
+    --danger: #ff4d6d;
+  }
+  
+  body {
+    margin: 0;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-light);
+  }
+  
+  /* Navbar */
+  .navbar {
+    background: var(--gradient);
+    padding: 1rem 0;
+    box-shadow: 0 0 15px rgba(0, 255, 200, 0.3);
+  }
+  .navbar .container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 1rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .navbar h1 {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 8px rgba(0,0,0,0.5);
+  }
+  
+  /* Buttons */
+  .btn {
+    padding: 0.6rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    color: white;
+  }
+  .btn.primary {
+    background: var(--accent);
+    color: #111;
+    box-shadow: 0 0 10px var(--accent);
+  }
+  .btn.primary:hover {
+    background: #00bbf9;
+    box-shadow: 0 0 14px #00bbf9;
+  }
+  .btn.danger {
+    background: var(--danger);
+    box-shadow: 0 0 10px var(--danger);
+  }
+  .btn.danger:hover {
+    background: #d62828;
+    box-shadow: 0 0 14px #d62828;
+  }
+  
+  /* Upload Section */
+  .upload h2 {
+    color: var(--accent);
+    margin-bottom: 0.5rem;
+  }
+  #uploadForm {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  #uploadForm input[type="file"],
+  #uploadForm input[type="text"] {
+    flex: 1;
+    padding: 0.6rem;
+    background: var(--bg-card);
+    border: 1px solid #2a2a2a;
+    border-radius: 6px;
+    color: var(--text-light);
+    outline: none;
+  }
+  #uploadForm input::placeholder {
+    color: var(--text-dim);
+  }
+  
+  /* Controls */
+  .controls {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .controls input,
+  .controls select {
+    flex: 1;
+    padding: 0.6rem;
+    background: var(--bg-card);
+    border: 1px solid #2a2a2a;
+    border-radius: 6px;
+    color: var(--text-light);
+  }
+  .controls input::placeholder {
+    color: var(--text-dim);
+  }
+  
+  /* Gallery */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 1.5rem;
+    padding: 1.5rem 0;
+  }
+  .card {
+    background: var(--bg-card);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 0 10px rgba(0,255,200,0.15);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 15px rgba(0,255,249,0.4);
+  }
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-bottom: 2px solid var(--accent);
+  }
+  .card-body {
+    padding: 0.8rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .card-body h3 {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .card-body p {
+    margin: 0;
+    font-size: 0.8rem;
+    color: var(--text-dim);
+  }
+  .card-actions {
+    display: flex;
+    gap: 0.5rem;
+  }
+  .fav-btn, .del-btn {
+    border: none;
+    padding: 0.4rem 0.6rem;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  .fav-btn {
+    background: transparent;
+    color: var(--accent);
+  }
+  .fav-btn.active {
+    color: var(--danger);
+    text-shadow: 0 0 8px var(--danger);
+  }
+  .del-btn {
+    background: transparent;
+    color: var(--danger);
+  }
+  .del-btn:hover {
+    color: white;
+    background: var(--danger);
+    box-shadow: 0 0 8px var(--danger);
+  }
+  
+  /* Footer */
+  .footer {
+    text-align: center;
+    padding: 1rem;
+    background: #1a1a1a;
+    color: var(--text-dim);
+    margin-top: 2rem;
+    border-top: 1px solid #2a2a2a;
+  }
+  .footer p {
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-light);
+  }
+  .footer span {
+    color: var(--accent);
+    font-weight: bold;
+  }
+  

@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>📸 Modern Image Gallery</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container">
+      <h1>📸 My Gallery</h1>
+      <button id="clearAll" class="btn danger">Clear All</button>
+    </div>
+  </nav>
+
+  <!-- Upload Section -->
+  <section class="upload container">
+    <h2>Upload an Image</h2>
+    <form id="uploadForm">
+      <input type="file" id="fileInput" accept="image/*"/>
+      <input type="text" id="titleInput" placeholder="Enter image title"/>
+      <button type="submit" class="btn primary">Upload</button>
+    </form>
+  </section>
+
+  <!-- Controls -->
+  <section class="controls container">
+    <input type="text" id="searchInput" placeholder="🔍 Search images..."/>
+    <select id="filterSelect">
+      <option value="all">All</option>
+      <option value="favorites">Favorites</option>
+    </select>
+  </section>
+
+  <!-- Gallery -->
+  <section class="gallery container" id="gallery"></section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Made with ❤️ using HTML, CSS & JS</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
